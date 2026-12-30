@@ -48,7 +48,13 @@ Copy-Item -LiteralPath $exe -Destination (Join-Path $dist 'PitWall.exe')
 foreach ($dir in @('server', 'shared', 'web', 'data')) {
   Copy-Item -LiteralPath (Join-Path $root $dir) -Destination (Join-Path $dist $dir) -Recurse
 }
-Copy-Item -LiteralPath (Join-Path $root '创建快捷方式.cmd') -Destination (Join-Path $dist '创建快捷方式.cmd')
+$shortcutCmd = Get-ChildItem -LiteralPath $root -Filter '*.cmd' -File |
+  Where-Object { $_.Name -ne 'start.cmd' } |
+  Select-Object -First 1
+if (-not $shortcutCmd) {
+  throw 'Shortcut creation .cmd not found in project root.'
+}
+Copy-Item -LiteralPath $shortcutCmd.FullName -Destination (Join-Path $dist $shortcutCmd.Name)
 
 $docs = Join-Path $dist 'docs'
 New-Item -ItemType Directory -Path $docs -Force | Out-Null
