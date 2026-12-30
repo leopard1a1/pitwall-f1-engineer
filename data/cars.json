@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "game": "f1-23",
+  "note": "F1 23 team performance profiles. 0-100 engineering estimates, not official telemetry.",
+  "cars": [
+    {
+      "id": "redbull",
+      "name": "Red Bull Racing",
+      "short": "RBR",
+      "color": "#3671C6",
+      "accent": "#1e3a8a",
+      "attributes": { "power": 95, "downforce": 96, "drag": 94, "mechanical": 90, "braking": 92, "tyreLife": 88, "balance": 0.05 },
+      "drivers": ["Max Verstappen", "Sergio Pérez"]
+    },
+    {
+      "id": "ferrari",
+      "name": "Ferrari",
+      "short": "FER",
+      "color": "#E80020",
+      "accent": "#7f1d1d",
+      "attributes": { "power": 97, "downforce": 90, "drag": 88, "mechanical": 86, "braking": 90, "tyreLife": 78, "balance": -0.12 },
+      "drivers": ["Charles Leclerc", "Carlos Sainz"]
+    },
+    {
+      "id": "mercedes",
+      "name": "Mercedes",
+      "short": "MER",
+      "color": "#27F4D2",
+      "accent": "#0f766e",
+      "attributes": { "power": 93, "downforce": 88, "drag": 90, "mechanical": 88, "braking": 91, "tyreLife": 84, "balance": -0.05 },
+      "drivers": ["Lewis Hamilton", "George Russell"]
+    },
+    {
+      "id": "aston",
+      "name": "Aston Martin",
+      "short": "AST",
+      "color": "#229971",
+      "accent": "#065f46",
+      "attributes": { "power": 86, "downforce": 88, "drag": 86, "mechanical": 84, "braking": 86, "tyreLife": 85, "balance": 0.02 },
+      "drivers": ["Fernando Alonso", "Lance Stroll"]
+    },
+    {
+      "id": "mclaren",
+      "name": "McLaren",
+      "short": "MCL",
+      "color": "#FF8000",
+      "accent": "#9a3412",
+      "attributes": { "power": 88, "downforce": 87, "drag": 85, "mechanical": 86, "braking": 87, "tyreLife": 82, "balance": 0.08 },
+      "drivers": ["Lando Norris", "Oscar Piastri"]
+    },
+    {
+      "id": "alpine",
+      "name": "Alpine",
+      "short": "ALP",
+      "color": "#FF87BC",
+      "accent": "#9d174d",
+      "attributes": { "power": 84, "downforce": 82, "drag": 83, "mechanical": 82, "braking": 83, "tyreLife": 80, "balance": -0.02 },
+      "drivers": ["Pierre Gasly", "Esteban Ocon"]
+    },
+    {
+      "id": "williams",
+      "name": "Williams",
+      "short": "WIL",
+      "color": "#64C4FF",
+      "accent": "#075985",
+      "attributes": { "power": 87, "downforce": 74, "drag": 78, "mechanical": 76, "braking": 78, "tyreLife": 76, "balance": -0.15 },
+      "drivers": ["Alexander Albon", "Logan Sargeant"]
+    },
+    {
+      "id": "alphatauri",
+      "name": "AlphaTauri",
+      "short": "AT",
+      "color": "#6692FF",
+      "accent": "#1e40af",
+      "attributes": { "power": 82, "downforce": 78, "drag": 80, "mechanical": 78, "braking": 80, "tyreLife": 75, "balance": 0.1 },
+      "drivers": ["Yuki Tsunoda", "Nyck de Vries"]
+    },
+    {
+      "id": "haas",
+      "name": "Haas",
+      "short": "HAS",
+      "color": "#B6BABD",
+      "accent": "#4b5563",
+      "attributes": { "power": 83, "downforce": 76, "drag": 77, "mechanical": 75, "braking": 79, "tyreLife": 70, "balance": 0.14 },
+      "drivers": ["Kevin Magnussen", "Nico Hülkenberg"]
+    },
+    {
+      "id": "alfa",
+      "name": "Alfa Romeo",
+      "short": "ALF",
+      "color": "#C92D4B",
+      "accent": "#7f1d1d",
+      "attributes": { "power": 80, "downforce": 77, "drag": 80, "mechanical": 79, "braking": 80, "tyreLife": 78, "balance": -0.08 },
+      "drivers": ["Valtteri Bottas", "Zhou Guanyu"]
+    }
+  ]
+}

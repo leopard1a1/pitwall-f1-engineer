@@ -1,0 +1,949 @@
+{
+  "schemaVersion": 1,
+  "game": "f1-23",
+  "tracks": [
+    {
+      "id": "bahrain",
+      "name": "巴林",
+      "circuit": "Bahrain International Circuit",
+      "country": "BHR",
+      "round": 1,
+      "lengthKm": 5.412,
+      "laps": 57,
+      "corners": 15,
+      "baseLap": 96,
+      "qualifyingLap": 93.8,
+      "downforce": 3,
+      "demands": {
+        "lowSpeed": 62,
+        "midSpeed": 58,
+        "highSpeed": 45,
+        "braking": 78,
+        "traction": 72,
+        "kerb": 38,
+        "roughness": 45,
+        "straightLine": 55,
+        "tyreStressFront": 62,
+        "tyreStressRear": 80
+      },
+      "overtaking": 55,
+      "pitLoss": 22,
+      "scChance": 0.45,
+      "rainChance": 0.05,
+      "temp": 28,
+      "compounds": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "notes": "后轮损耗大，正赛优先保后胎；低速牵引区需要稳定的出弯。",
+      "sectors": [
+        "T1-4 重刹+牵引",
+        "T5-10 中速组合",
+        "T11-15 高速+直道"
+      ]
+    },
+    {
+      "id": "saudi_arabia",
+      "name": "沙特阿拉伯",
+      "circuit": "Jeddah Corniche Circuit",
+      "country": "SAU",
+      "round": 2,
+      "lengthKm": 6.174,
+      "laps": 50,
+      "corners": 27,
+      "baseLap": 92,
+      "qualifyingLap": 89.8,
+      "downforce": 1,
+      "demands": {
+        "lowSpeed": 45,
+        "midSpeed": 55,
+        "highSpeed": 82,
+        "braking": 58,
+        "traction": 48,
+        "kerb": 42,
+        "roughness": 68,
+        "straightLine": 82,
+        "tyreStressFront": 45,
+        "tyreStressRear": 55
+      },
+      "overtaking": 65,
+      "pitLoss": 21,
+      "scChance": 0.55,
+      "rainChance": 0.05,
+      "temp": 30,
+      "compounds": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "notes": "高速街道赛，低下压力与稳定性优先；路肩与墙面容错低。",
+      "sectors": [
+        "T1-4 高速连续弯",
+        "T5-13 中高速",
+        "T14-27 街道高速"
+      ]
+    },
+    {
+      "id": "australia",
+      "name": "澳大利亚",
+      "circuit": "Albert Park Circuit",
+      "country": "AUS",
+      "round": 3,
+      "lengthKm": 5.278,
+      "laps": 58,
+      "corners": 14,
+      "baseLap": 82,
+      "qualifyingLap": 79.8,
+      "downforce": 3,
+      "demands": {
+        "lowSpeed": 58,
+        "midSpeed": 62,
+        "highSpeed": 62,
+        "braking": 62,
+        "traction": 58,
+        "kerb": 45,
+        "roughness": 42,
+        "straightLine": 62,
+        "tyreStressFront": 55,
+        "tyreStressRear": 60
+      },
+      "overtaking": 58,
+      "pitLoss": 20,
+      "scChance": 0.4,
+      "rainChance": 0.18,
+      "temp": 22,
+      "compounds": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "notes": "中速弯为主，需要平衡的翼片与稳定的入弯；温度偏低时注意轮胎升温。",
+      "sectors": [
+        "T1-3 重刹",
+        "T4-9 中速",
+        "T10-14 高速"
+      ]
+    },
+    {
+      "id": "azerbaijan",
+      "name": "阿塞拜疆",
+      "circuit": "Baku City Circuit",
+      "country": "AZE",
+      "round": 4,
+      "lengthKm": 6.003,
+      "laps": 51,
+      "corners": 20,
+      "baseLap": 106.5,
+      "qualifyingLap": 104.3,
+      "downforce": 1,
+      "demands": {
+        "lowSpeed": 50,
+        "midSpeed": 50,
+        "highSpeed": 65,
+        "braking": 72,
+        "traction": 55,
+        "kerb": 55,
+        "roughness": 75,
+        "straightLine": 88,
+        "tyreStressFront": 50,
+        "tyreStressRear": 55
+      },
+      "overtaking": 72,
+      "pitLoss": 23,
+      "scChance": 0.55,
+      "rainChance": 0.05,
+      "temp": 25,
+      "compounds": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "notes": "超长直道要求低阻；城堡段需要机械抓地与路肩容忍。",
+      "sectors": [
+        "T1-3 重刹",
+        "T4-15 街道组合",
+        "T16-20 超长直道"
+      ]
+    },
+    {
+      "id": "miami",
+      "name": "迈阿密",
+      "circuit": "Miami International Autodrome",
+      "country": "USA",
+      "round": 5,
+      "lengthKm": 5.412,
+      "laps": 57,
+      "corners": 19,
+      "baseLap": 92,
+      "qualifyingLap": 89.8,
+      "downforce": 2,
+      "demands": {
+        "lowSpeed": 60,
+        "midSpeed": 60,
+        "highSpeed": 62,
+        "braking": 65,
+        "traction": 62,
+        "kerb": 48,
+        "roughness": 48,
+        "straightLine": 72,
+        "tyreStressFront": 55,
+        "tyreStressRear": 65
+      },
+      "overtaking": 55,
+      "pitLoss": 21,
+      "scChance": 0.45,
+      "rainChance": 0.18,
+      "temp": 30,
+      "compounds": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "notes": "混合型赛道，直道与中速弯并重；高温下后轮管理是关键。",
+      "sectors": [
+        "T1-3 重刹",
+        "T4-11 中速",
+        "T12-19 高速"
+      ]
+    },
+    {
+      "id": "imola",
+      "name": "艾米利亚-罗马涅",
+      "circuit": "Autodromo Enzo e Dino Ferrari",
+      "country": "ITA",
+      "round": 6,
+      "lengthKm": 4.909,
+      "laps": 63,
+      "corners": 19,
+      "baseLap": 80,
+      "qualifyingLap": 77.8,
+      "downforce": 4,
+      "demands": {
+        "lowSpeed": 62,
+        "midSpeed": 70,
+        "highSpeed": 65,
+        "braking": 68,
+        "traction": 60,
+        "kerb": 62,
+        "roughness": 40,
+        "straightLine": 58,
+        "tyreStressFront": 65,
+        "tyreStressRear": 62
+      },
+      "overtaking": 40,
+      "pitLoss": 21,
+      "scChance": 0.35,
+      "rainChance": 0.15,
+      "temp": 22,
+      "compounds": [
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "notes": "连续中速弯与路肩，需要前部响应；排位与正赛差异明显。",
+      "sectors": [
+        "T1-4 重刹",
+        "T5-14 中速组合",
+        "T15-19 高速"
+      ]
+    },
+    {
+      "id": "monaco",
+      "name": "摩纳哥",
+      "circuit": "Circuit de Monaco",
+      "country": "MCO",
+      "round": 7,
+      "lengthKm": 3.337,
+      "laps": 78,
+      "corners": 19,
+      "baseLap": 78,
+      "qualifyingLap": 75.8,
+      "downforce": 5,
+      "demands": {
+        "lowSpeed": 95,
+        "midSpeed": 70,
+        "highSpeed": 30,
+        "braking": 62,
+        "traction": 88,
+        "kerb": 30,
+        "roughness": 30,
+        "straightLine": 8,
+        "tyreStressFront": 55,
+        "tyreStressRear": 70
+      },
+      "overtaking": 15,
+      "pitLoss": 20,
+      "scChance": 0.3,
+      "rainChance": 0.1,
+      "temp": 24,
+      "compounds": [
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "notes": "最大下压力；机械抓地、牵引与车手信心优先，直道几乎不重要。",
+      "sectors": [
+        "T1-6 低速",
+        "T7-13 中速",
+        "T14-19 低速+隧道"
+      ]
+    },
+    {
+      "id": "spain",
+      "name": "西班牙",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "country": "ESP",
+      "round": 8,
+      "lengthKm": 4.657,
+      "laps": 66,
+      "corners": 14,
+      "baseLap": 78.5,
+      "qualifyingLap": 76.3,
+      "downforce": 4,
+      "demands": {
+        "lowSpeed": 58,
+        "midSpeed": 72,
+        "highSpeed": 72,
+        "braking": 60,
+        "traction": 55,
+        "kerb": 55,
+        "roughness": 38,
+        "straightLine": 62,
+        "tyreStressFront": 80,
+        "tyreStressRear": 68
+      },
+      "overtaking": 38,
+      "pitLoss": 21,
+      "scChance": 0.3,
+      "rainChance": 0.1,
+      "temp": 27,
+      "compounds": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "notes": "前轮损耗与高速平衡是重点；长距离中后段容易推头。",
+      "sectors": [
+        "T1-3 高速",
+        "T4-9 中速",
+        "T10-14 低速+直道"
+      ]
+    },
+    {
+      "id": "canada",
+      "name": "加拿大",
+      "circuit": "Circuit Gilles-Villeneuve",
+      "country": "CAN",
+      "round": 9,
+      "lengthKm": 4.361,
+      "laps": 70,
+      "corners": 14,
+      "baseLap": 77,
+      "qualifyingLap": 74.8,
+      "downforce": 3,
+      "demands": {
+        "lowSpeed": 62,
+        "midSpeed": 55,
+        "highSpeed": 55,
+        "braking": 78,
+        "traction": 70,
+        "kerb": 58,
+        "roughness": 52,
+        "straightLine": 55,
+        "tyreStressFront": 60,
+        "tyreStressRear": 72
+      },
+      "overtaking": 65,
+      "pitLoss": 20,
+      "scChance": 0.45,
+      "rainChance": 0.25,
+      "temp": 24,
+      "compounds": [
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "notes": "重刹与牵引交替，刹车稳定性与后轮保护优先；路肩使用要克制。",
+      "sectors": [
+        "T1-3 重刹",
+        "T4-9 中速",
+        "T10-14 重刹+直道"
+      ]
+    },
+    {
+      "id": "austria",
+      "name": "奥地利",
+      "circuit": "Red Bull Ring",
+      "country": "AUT",
+      "round": 10,
+      "lengthKm": 4.318,
+      "laps": 71,
+      "corners": 10,
+      "baseLap": 68.5,
+      "qualifyingLap": 66.3,
+      "downforce": 3,
+      "demands": {
+        "lowSpeed": 50,
+        "midSpeed": 55,
+        "highSpeed": 65,
+        "braking": 70,
+        "traction": 62,
+        "kerb": 62,
+        "roughness": 42,
+        "straightLine": 68,
+        "tyreStressFront": 58,
+        "tyreStressRear": 68
+      },
+      "overtaking": 62,
+      "pitLoss": 19,
+      "scChance": 0.4,
+      "rainChance": 0.2,
+      "temp": 24,
+      "compounds": [
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "notes": "短赛道、高坡度，牵引与制动稳定性并重；赛道限制容易吃罚。",
+      "sectors": [
+        "T1-3 上坡重刹",
+        "T4-6 中速",
+        "T7-10 高速下坡"
+      ]
+    },
+    {
+      "id": "silverstone",
+      "name": "英国",
+      "circuit": "Silverstone Circuit",
+      "country": "GBR",
+      "round": 11,
+      "lengthKm": 5.891,
+      "laps": 52,
+      "corners": 18,
+      "baseLap": 92,
+      "qualifyingLap": 89.8,
+      "downforce": 4,
+      "demands": {
+        "lowSpeed": 55,
+        "midSpeed": 72,
+        "highSpeed": 85,
+        "braking": 58,
+        "traction": 55,
+        "kerb": 58,
+        "roughness": 42,
+        "straightLine": 62,
+        "tyreStressFront": 82,
+        "tyreStressRear": 70
+      },
+      "overtaking": 55,
+      "pitLoss": 21,
+      "scChance": 0.35,
+      "rainChance": 0.25,
+      "temp": 21,
+      "compounds": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "notes": "高速连续弯，前翼与稳定性优先；前轮温度与胎压管理关键。",
+      "sectors": [
+        "T1-6 高速",
+        "T7-13 中速",
+        "T14-18 高速"
+      ]
+    },
+    {
+      "id": "hungary",
+      "name": "匈牙利",
+      "circuit": "Hungaroring",
+      "country": "HUN",
+      "round": 12,
+      "lengthKm": 4.381,
+      "laps": 70,
+      "corners": 14,
+      "baseLap": 82.5,
+      "qualifyingLap": 80.3,
+      "downforce": 5,
+      "demands": {
+        "lowSpeed": 82,
+        "midSpeed": 65,
+        "highSpeed": 35,
+        "braking": 58,
+        "traction": 78,
+        "kerb": 38,
+        "roughness": 45,
+        "straightLine": 22,
+        "tyreStressFront": 60,
+        "tyreStressRear": 70
+      },
+      "overtaking": 28,
+      "pitLoss": 20,
+      "scChance": 0.3,
+      "rainChance": 0.15,
+      "temp": 28,
+      "compounds": [
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "notes": "高下压力、低速牵引；正赛超车难，排位与保胎权重都高。",
+      "sectors": [
+        "T1-4 低速",
+        "T5-10 中速",
+        "T11-14 低速+直道"
+      ]
+    },
+    {
+      "id": "spa",
+      "name": "比利时",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "country": "BEL",
+      "round": 13,
+      "lengthKm": 7.004,
+      "laps": 44,
+      "corners": 19,
+      "baseLap": 110,
+      "qualifyingLap": 107.8,
+      "downforce": 1,
+      "demands": {
+        "lowSpeed": 45,
+        "midSpeed": 60,
+        "highSpeed": 75,
+        "braking": 65,
+        "traction": 45,
+        "kerb": 48,
+        "roughness": 52,
+        "straightLine": 92,
+        "tyreStressFront": 55,
+        "tyreStressRear": 60
+      },
+      "overtaking": 78,
+      "pitLoss": 23,
+      "scChance": 0.55,
+      "rainChance": 0.35,
+      "temp": 19,
+      "compounds": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "notes": "低阻+高速，翼片取舍决定圈速；天气变化快，雨胎预案必备。",
+      "sectors": [
+        "T1-5 高速下坡",
+        "T6-14 中速",
+        "T15-19 高速+直道"
+      ]
+    },
+    {
+      "id": "netherlands",
+      "name": "荷兰",
+      "circuit": "Circuit Zandvoort",
+      "country": "NED",
+      "round": 14,
+      "lengthKm": 4.259,
+      "laps": 72,
+      "corners": 14,
+      "baseLap": 74.5,
+      "qualifyingLap": 72.3,
+      "downforce": 5,
+      "demands": {
+        "lowSpeed": 72,
+        "midSpeed": 62,
+        "highSpeed": 55,
+        "braking": 58,
+        "traction": 72,
+        "kerb": 65,
+        "roughness": 45,
+        "straightLine": 38,
+        "tyreStressFront": 62,
+        "tyreStressRear": 68
+      },
+      "overtaking": 32,
+      "pitLoss": 20,
+      "scChance": 0.35,
+      "rainChance": 0.25,
+      "temp": 22,
+      "compounds": [
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "notes": "倾斜弯带来独特载荷，下压力与机械抓地并重；路肩较多。",
+      "sectors": [
+        "T1-3 高速倾斜弯",
+        "T4-9 中速",
+        "T10-14 低速"
+      ]
+    },
+    {
+      "id": "monza",
+      "name": "意大利",
+      "circuit": "Autodromo Nazionale Monza",
+      "country": "ITA",
+      "round": 15,
+      "lengthKm": 5.793,
+      "laps": 53,
+      "corners": 11,
+      "baseLap": 85,
+      "qualifyingLap": 82.8,
+      "downforce": 1,
+      "demands": {
+        "lowSpeed": 30,
+        "midSpeed": 45,
+        "highSpeed": 55,
+        "braking": 82,
+        "traction": 35,
+        "kerb": 42,
+        "roughness": 35,
+        "straightLine": 96,
+        "tyreStressFront": 45,
+        "tyreStressRear": 50
+      },
+      "overtaking": 70,
+      "pitLoss": 20,
+      "scChance": 0.4,
+      "rainChance": 0.1,
+      "temp": 26,
+      "compounds": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "notes": "极低下压力；直道效率、刹车稳定性与路肩容忍是核心。",
+      "sectors": [
+        "T1-3 重刹",
+        "T4-8 中速",
+        "T9-11 高速+长直道"
+      ]
+    },
+    {
+      "id": "singapore",
+      "name": "新加坡",
+      "circuit": "Marina Bay Street Circuit",
+      "country": "SGP",
+      "round": 16,
+      "lengthKm": 4.94,
+      "laps": 62,
+      "corners": 19,
+      "baseLap": 98,
+      "qualifyingLap": 95.8,
+      "downforce": 5,
+      "demands": {
+        "lowSpeed": 88,
+        "midSpeed": 62,
+        "highSpeed": 30,
+        "braking": 75,
+        "traction": 85,
+        "kerb": 40,
+        "roughness": 85,
+        "straightLine": 18,
+        "tyreStressFront": 52,
+        "tyreStressRear": 78
+      },
+      "overtaking": 20,
+      "pitLoss": 23,
+      "scChance": 0.35,
+      "rainChance": 0.25,
+      "temp": 32,
+      "compounds": [
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "notes": "高湿高热、低速牵引；后轮过热与刹车温度管理决定正赛。",
+      "sectors": [
+        "T1-6 低速",
+        "T7-13 中速",
+        "T14-19 低速"
+      ]
+    },
+    {
+      "id": "japan",
+      "name": "日本",
+      "circuit": "Suzuka International Racing Course",
+      "country": "JPN",
+      "round": 17,
+      "lengthKm": 5.807,
+      "laps": 53,
+      "corners": 18,
+      "baseLap": 94,
+      "qualifyingLap": 91.8,
+      "downforce": 4,
+      "demands": {
+        "lowSpeed": 55,
+        "midSpeed": 70,
+        "highSpeed": 82,
+        "braking": 62,
+        "traction": 55,
+        "kerb": 55,
+        "roughness": 40,
+        "straightLine": 58,
+        "tyreStressFront": 78,
+        "tyreStressRear": 65
+      },
+      "overtaking": 48,
+      "pitLoss": 21,
+      "scChance": 0.35,
+      "rainChance": 0.2,
+      "temp": 24,
+      "compounds": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "notes": "高速 S 弯，前部响应与气动稳定性优先；前轮损耗明显。",
+      "sectors": [
+        "T1-7 高速",
+        "T8-14 中速",
+        "T15-18 低速+直道"
+      ]
+    },
+    {
+      "id": "qatar",
+      "name": "卡塔尔",
+      "circuit": "Lusail International Circuit",
+      "country": "QAT",
+      "round": 18,
+      "lengthKm": 5.419,
+      "laps": 57,
+      "corners": 16,
+      "baseLap": 87,
+      "qualifyingLap": 84.8,
+      "downforce": 3,
+      "demands": {
+        "lowSpeed": 58,
+        "midSpeed": 70,
+        "highSpeed": 75,
+        "braking": 55,
+        "traction": 55,
+        "kerb": 55,
+        "roughness": 38,
+        "straightLine": 62,
+        "tyreStressFront": 75,
+        "tyreStressRear": 72
+      },
+      "overtaking": 45,
+      "pitLoss": 22,
+      "scChance": 0.3,
+      "rainChance": 0.05,
+      "temp": 30,
+      "compounds": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "notes": "高速中速混合，前轮与侧向载荷大；正赛胎压与保胎优先。",
+      "sectors": [
+        "T1-6 中高速",
+        "T7-12 中速",
+        "T13-16 高速"
+      ]
+    },
+    {
+      "id": "usa",
+      "name": "美国",
+      "circuit": "Circuit of The Americas",
+      "country": "USA",
+      "round": 19,
+      "lengthKm": 5.513,
+      "laps": 56,
+      "corners": 20,
+      "baseLap": 99,
+      "qualifyingLap": 96.8,
+      "downforce": 4,
+      "demands": {
+        "lowSpeed": 55,
+        "midSpeed": 65,
+        "highSpeed": 75,
+        "braking": 65,
+        "traction": 55,
+        "kerb": 60,
+        "roughness": 55,
+        "straightLine": 65,
+        "tyreStressFront": 72,
+        "tyreStressRear": 68
+      },
+      "overtaking": 55,
+      "pitLoss": 21,
+      "scChance": 0.4,
+      "rainChance": 0.2,
+      "temp": 28,
+      "compounds": [
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "notes": "第一段上坡重刹与高速组合，平衡与制动稳定性并重；路面颠簸。",
+      "sectors": [
+        "T1-6 上坡重刹",
+        "T7-12 中速",
+        "T13-20 高速"
+      ]
+    },
+    {
+      "id": "mexico",
+      "name": "墨西哥",
+      "circuit": "Autódromo Hermanos Rodríguez",
+      "country": "MEX",
+      "round": 20,
+      "lengthKm": 4.304,
+      "laps": 71,
+      "corners": 17,
+      "baseLap": 83,
+      "qualifyingLap": 80.8,
+      "downforce": 4,
+      "demands": {
+        "lowSpeed": 55,
+        "midSpeed": 60,
+        "highSpeed": 55,
+        "braking": 70,
+        "traction": 60,
+        "kerb": 50,
+        "roughness": 48,
+        "straightLine": 62,
+        "tyreStressFront": 62,
+        "tyreStressRear": 68
+      },
+      "overtaking": 60,
+      "pitLoss": 20,
+      "scChance": 0.45,
+      "rainChance": 0.1,
+      "temp": 22,
+      "compounds": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "notes": "高海拔低阻，翼片效率与刹车散热关键；低速牵引段需要稳定。",
+      "sectors": [
+        "T1-4 长直道+重刹",
+        "T5-12 中速",
+        "T13-17 高速"
+      ]
+    },
+    {
+      "id": "brazil",
+      "name": "巴西",
+      "circuit": "Autódromo José Carlos Pace",
+      "country": "BRA",
+      "round": 21,
+      "lengthKm": 4.309,
+      "laps": 71,
+      "corners": 15,
+      "baseLap": 74,
+      "qualifyingLap": 71.8,
+      "downforce": 3,
+      "demands": {
+        "lowSpeed": 60,
+        "midSpeed": 55,
+        "highSpeed": 65,
+        "braking": 65,
+        "traction": 70,
+        "kerb": 55,
+        "roughness": 58,
+        "straightLine": 62,
+        "tyreStressFront": 58,
+        "tyreStressRear": 70
+      },
+      "overtaking": 70,
+      "pitLoss": 19,
+      "scChance": 0.5,
+      "rainChance": 0.3,
+      "temp": 24,
+      "compounds": [
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "notes": "短圈、逆时针、爬坡；牵引与雨战概率都高，正赛策略灵活。",
+      "sectors": [
+        "T1-3 低速",
+        "T4-10 中速",
+        "T11-15 高速+直道"
+      ]
+    },
+    {
+      "id": "las_vegas",
+      "name": "拉斯维加斯",
+      "circuit": "Las Vegas Strip Circuit",
+      "country": "USA",
+      "round": 22,
+      "lengthKm": 6.201,
+      "laps": 50,
+      "corners": 17,
+      "baseLap": 98,
+      "qualifyingLap": 95.8,
+      "downforce": 1,
+      "demands": {
+        "lowSpeed": 40,
+        "midSpeed": 45,
+        "highSpeed": 60,
+        "braking": 62,
+        "traction": 45,
+        "kerb": 38,
+        "roughness": 55,
+        "straightLine": 96,
+        "tyreStressFront": 42,
+        "tyreStressRear": 55
+      },
+      "overtaking": 68,
+      "pitLoss": 22,
+      "scChance": 0.45,
+      "rainChance": 0.05,
+      "temp": 12,
+      "compounds": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "notes": "超长直道与低温，低阻+轮胎升温是核心；路面抓地变化大。",
+      "sectors": [
+        "T1-4 直道",
+        "T5-12 中速",
+        "T13-17 高速+直道"
+      ]
+    },
+    {
+      "id": "abudhabi",
+      "name": "阿布扎比",
+      "circuit": "Yas Marina Circuit",
+      "country": "ARE",
+      "round": 23,
+      "lengthKm": 5.281,
+      "laps": 58,
+      "corners": 16,
+      "baseLap": 89,
+      "qualifyingLap": 86.8,
+      "downforce": 3,
+      "demands": {
+        "lowSpeed": 60,
+        "midSpeed": 62,
+        "highSpeed": 68,
+        "braking": 60,
+        "traction": 60,
+        "kerb": 55,
+        "roughness": 35,
+        "straightLine": 65,
+        "tyreStressFront": 58,
+        "tyreStressRear": 62
+      },
+      "overtaking": 42,
+      "pitLoss": 21,
+      "scChance": 0.3,
+      "rainChance": 0.05,
+      "temp": 27,
+      "compounds": [
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "notes": "赛季收官，混合型赛道；傍晚降温，轮胎升温与策略窗口需留意。",
+      "sectors": [
+        "T1-3 重刹",
+        "T4-10 中速",
+        "T11-16 高速"
+      ]
+    }
+  ]
+}

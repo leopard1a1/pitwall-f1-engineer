@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <title>PitWall · F1 工程师台</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/web/assets/pitwall-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/web/assets/pitwall-16.png" />
+  <link rel="icon" type="image/png" sizes="256x256" href="/web/assets/pitwall-256.png" />
+  <link rel="apple-touch-icon" href="/web/assets/pitwall-256.png" />
+  <link rel="stylesheet" href="/web/css/tokens.css" />
+  <link rel="stylesheet" href="/web/css/layout.css" />
+  <link rel="stylesheet" href="/web/css/components.css" />
+  <link rel="stylesheet" href="/web/css/views.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <span class="brand-mark-red"></span>
+          <span class="brand-mark-line"></span>
+          <span class="brand-mark-line short"></span>
+        </div>
+        <div class="brand-text">
+          <strong>PITWALL</strong>
+          <span>F1 工程师台</span>
+        </div>
+      </div>
+
+      <div class="topbar-context" id="topbar-context"></div>
+
+      <div class="topbar-right">
+        <div class="connection-pill" id="connection-pill">
+          <span class="dot"></span>
+          <span id="connection-text">未连接</span>
+        </div>
+        <button class="btn btn-ghost btn-sm" id="btn-udp" type="button">连接 F1 23</button>
+        <button class="btn btn-ghost btn-sm" id="btn-demo" type="button">启动演示</button>
+        <div class="clock" id="clock">--:--</div>
+      </div>
+    </header>
+
+    <aside class="sidebar" id="sidebar">
+      <nav class="nav" id="nav"></nav>
+      <div class="sidebar-footer">
+        <div class="sidebar-card">
+          <span class="eyebrow">游戏通道</span>
+          <strong id="sidebar-game">F1 23</strong>
+          <span id="sidebar-udp">UDP 2023 · 20777</span>
+        </div>
+        <div class="sidebar-note">非官方粉丝工具 · 数据仅供参考</div>
+      </div>
+    </aside>
+
+    <main class="main" id="view" tabindex="-1"></main>
+  </div>
+
+  <div class="toast-stack" id="toast-stack" aria-live="polite"></div>
+  <div id="modal-root"></div>
+
+  <noscript>需要启用 JavaScript 才能使用 PitWall。</noscript>
+  <script type="module" src="/web/js/app.js"></script>
+</body>
+</html>

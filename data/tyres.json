@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "note": "F1 23 dry/wet compound model. Pace is seconds relative to the medium dry compound; degradation is seconds/lap before the cliff.",
+  "raceWear": {
+    "mode": "inverse",
+    "min": 1,
+    "max": 12,
+    "note": "Short races compress tyre wear into fewer laps. Auto scale = full race laps / race laps (5 laps at Bahrain ≈ 11.4×); override it in the plan screen if the game's multiplier differs."
+  },
+  "compounds": [
+    { "id": "C1", "name": "C1", "role": "hard", "color": "#f4f4f4", "text": "#111111", "pace": 1.15, "deg": 0.024, "cliff": 42, "warmup": 4, "tempWindow": [95, 125] },
+    { "id": "C2", "name": "C2", "role": "hard", "color": "#f4f4f4", "text": "#111111", "pace": 0.82, "deg": 0.030, "cliff": 37, "warmup": 3, "tempWindow": [95, 125] },
+    { "id": "C3", "name": "C3", "role": "medium", "color": "#ffd400", "text": "#111111", "pace": 0.45, "deg": 0.038, "cliff": 32, "warmup": 3, "tempWindow": [90, 120] },
+    { "id": "C4", "name": "C4", "role": "soft", "color": "#ff2d2d", "text": "#ffffff", "pace": 0.05, "deg": 0.050, "cliff": 26, "warmup": 2, "tempWindow": [85, 115] },
+    { "id": "C5", "name": "C5", "role": "soft", "color": "#ff2d2d", "text": "#ffffff", "pace": -0.28, "deg": 0.064, "cliff": 21, "warmup": 2, "tempWindow": [80, 110] },
+    { "id": "inter", "name": "半雨胎", "role": "inter", "color": "#38bdf8", "text": "#082f49", "pace": 8.0, "deg": 0.070, "cliff": 30, "warmup": 2, "tempWindow": [40, 80] },
+    { "id": "wet", "name": "全雨胎", "role": "wet", "color": "#2563eb", "text": "#ffffff", "pace": 9.5, "deg": 0.060, "cliff": 32, "warmup": 2, "tempWindow": [30, 70] }
+  ],
+  "roles": {
+    "soft": "软胎",
+    "medium": "中性胎",
+    "hard": "硬胎",
+    "inter": "半雨胎",
+    "wet": "全雨胎"
+  }
+}
